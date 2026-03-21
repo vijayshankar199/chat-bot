@@ -17,7 +17,7 @@ function Chatbot({ closeChat }) {
         inputRef.current.value = ""
 
         try {
-            const res = await fetch("http://127.0.0.1:8000/chat/chatbot/", {
+            const res = await fetch("https://chat-bot-5rtm.onrender.com/chat/chatbot", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
