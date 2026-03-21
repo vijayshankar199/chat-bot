@@ -1,4 +1,4 @@
-﻿# ================== CORE ==================
+# ================== DJANGO CORE ==================
 Django==4.2.11
 djangorestframework==3.14.0
 django-cors-headers==4.3.1
@@ -7,34 +7,24 @@ whitenoise==6.6.0
 # ================== SERVER ==================
 gunicorn==21.2.0
 
-# ================== API / AI ==================
+# ================== AI / APIs ==================
 openai==1.30.1
 google-generativeai==0.8.3
-sambanova==1.5.1   
+sambanova==1.5.1
 
 # ================== HTTP ==================
 requests==2.31.0
-httpx==0.27.0
-aiohttp==3.9.5
-anyio==4.3.0
-sniffio==1.3.1
 
-# ================== DATA ==================
-pydantic==1.10.13
+# ================== COMPATIBILITY FIX ==================
+pydantic>=2.7,<3
 typing-extensions>=4.14,<5
-
-# ================== DATABASE (optional) ==================
-psycopg2-binary==2.9.9
-mysql-connector-python==8.3.0
 
 # ================== UTILITIES ==================
 python-dotenv==1.0.1
 pyjokes==0.6.0
-tqdm==4.66.2
 python-dateutil==2.9.0
+tqdm==4.66.2
 
-# ================== SECURITY / REQUEST SUPPORT ==================
-urllib3==2.2.1
-certifi==2024.2.2
-charset-normalizer==3.3.2
-idna==3.6
+# ================== OPTIONAL DATABASE ==================
+psycopg2-binary==2.9.9
+mysql-connector-python==8.3.0
